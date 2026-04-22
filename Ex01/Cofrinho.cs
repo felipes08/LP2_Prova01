@@ -104,16 +104,21 @@ namespace Ex01
             Console.WriteLine("\tR$0,05: " + qntMoedasDeCincoCentavos.ToString());
             Console.WriteLine("\tR$0,01: " + qntMoedasDeUmCentavo.ToString());
 
-            Console.WriteLine("\nQuantidade total de moedas: " + Moedas.Count().ToString());
+            //Console.WriteLine("\nQuantidade total de moedas: " + Moedas.Count().ToString());
 
 
-            double totalReais = 0;
-            foreach (Moeda moeda in Moedas)
-            {
-                totalReais += moeda.getValor();
-            }
-            Console.WriteLine("\nValor total: " + totalReais.ToString("C2"));
-            Console.WriteLine("Valor total em Dolar: USD " + (totalReais / 5).ToString("F2"));
+            //double totalReais = 0;
+            //foreach (Moeda moeda in Moedas)
+            //{
+            //    totalReais += moeda.getValor();
+            //}
+            //Console.WriteLine("\nValor total: " + totalReais.ToString("C2"));
+            //Console.WriteLine("Valor total em Dolar: USD " + (totalReais / 5).ToString("F2"));
+            
+            
+            Console.WriteLine("\nQuantidade total de moedas: " + quantidadeMoedas().ToString());
+            Console.WriteLine("\nValor total: " + valorTotalReais().ToString("C2"));
+            Console.WriteLine("Valor total em Dolar: USD " + valorTotalDolar(5).ToString("F2"));
 
 
 
